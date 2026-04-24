@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    text-align: center;
+}
+
+.container {
+    width: 400px;
+    margin: 30px auto;
+}
+
+.calculator {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#display {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    text-align: right;
+    padding: 5px;
+}
+
+.buttons button {
+    width: 22%;
+    margin: 3px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.timer {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#time {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.timer-buttons button {
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
